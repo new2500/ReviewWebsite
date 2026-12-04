@@ -69,7 +69,7 @@ function checklogin()
 <head>
 
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>用户登录</title>
+<title>User Login</title>
 </head>
 <body>
 <div id="top">
