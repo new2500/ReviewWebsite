@@ -8,7 +8,7 @@
 <script type="text/javascript" src="js/ajax.js"></script>
 <link rel="stylesheet" type="text/css" href="css/style.css">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>用户列表</title>
+<title>User List</title>
 </head>
 <body>
 

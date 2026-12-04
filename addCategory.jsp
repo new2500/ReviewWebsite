@@ -6,7 +6,7 @@
 <script type="text/javascript" src="js/david.js"></script>
 <link rel="stylesheet" type="text/css" href="css/style.css">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>添加分类</title>
+<title>Add Category</title>
 </head>
 <body>
 <div id="top">

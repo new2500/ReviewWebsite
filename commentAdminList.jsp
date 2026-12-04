@@ -7,7 +7,7 @@
 <script type="text/javascript" src="js/david.js"></script>
 <script type="text/javascript" src="js/ajax.js"></script>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>评论列表</title>
+<title>Comments</title>
 </head>
 <body>
 <div id="top">

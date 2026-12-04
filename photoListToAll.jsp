@@ -7,7 +7,7 @@
 <script type="text/javascript" src="js/david.js"></script>
 
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>商品列表</title>
+<title>Product List</title>
 </head>
 <body>
 <div id="top">

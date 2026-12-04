@@ -7,7 +7,7 @@
 <script type="text/javascript" src="js/ajax.js"></script>
 <link rel="stylesheet" type="text/css" href="css/style.css">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>用户注册</title>
+<title>Product Review Platform</title>
 </head>
 <body>
 <div id="top">
@@ -19,7 +19,7 @@
 	</div>					
 </div>
 
-<div class="validater"> Copyright © 2011.12 <br />
-           <a href="#">黄俊智，all rights reserved</a><br> </div>
+<div class="validater"> Copyright © 2011 <br />
+           <a href="#">All rights reserved</a><br> </div>
 </body>
 </html>

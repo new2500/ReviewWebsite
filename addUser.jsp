@@ -57,7 +57,7 @@ function checkregister()
 <script type="text/javascript" src="js/ajax.js"></script>
 <link rel="stylesheet" type="text/css" href="css/style.css">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>用户注册</title>
+<title>User Registration</title>
 </head>
 <form name="registerform" onsubmit="return checkregister()" action="register.jsp" method="post">
 <TABLE height="100%" cellSpacing=0 cellPadding=0 width="100%" bgColor=#FFFFF

@@ -7,7 +7,7 @@
 <script type="text/javascript" src="js/david.js"></script>
 <script type="text/javascript" src="js/ajax.js"></script>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>用户信息</title>
+<title>User Information</title>
 </head>
 <body>
 <div id="top">
